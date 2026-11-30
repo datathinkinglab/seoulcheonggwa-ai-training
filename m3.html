@@ -20,7 +20,7 @@
         <div class="card tilt" style="flex:1"><span class="pill">03</span><h4 style="margin-top:8px">소매 · 서울</h4><p>원/1kg · 교육용 가상 자료</p></div>
         <div class="card tilt" style="flex:1"><span class="pill green">04</span><h4 style="margin-top:8px">날씨 · 인제</h4><p>℃ · mm · 교육용 가상 자료</p></div>
       </div>
-      <p class="src pop">실제 KAMIS·기상청 자료를 직접 내려받는 방법은 부록 A6에 있습니다.</p>
+      <p class="src pop">실제 KAMIS·기상청 자료를 직접 내려받는 방법은 실습 4 바로 앞 참고 페이지에 있습니다.</p>
     </div>
   </div>
 </section>
@@ -109,6 +109,42 @@
       <div class="card pop"><h4>지수 = 그날 가격 ÷ 첫날 가격 × 100</h4><p style="font-size:20px">100 → 110이면 시작일 대비 <b style="color:var(--orange)">10% 상승</b><br>100 → 58이면 시작일 대비 <b style="color:var(--g800)">42% 하락</b></p></div>
       <div class="card soft pop"><h4>예) 경매 09/28</h4><p style="font-size:20px">3,046 ÷ 5,288 × 100 = <b>57.6</b></p></div>
       <div class="card soft pop"><h4>예) 소매 09/28 (가상 03)</h4><p style="font-size:20px">7,830 ÷ 7,990 × 100 = <b>98.0</b></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 참고 · 공공 자료 직접 받기 -->
+<section class="slide" data-no="참고" data-title="참고 · 실제 공공 자료 직접 내려받기" data-result="실제 소매·날씨 파일 2개 (선택)">
+  <h2 class="s-title kinetic">참고 · 실제 공공 자료 직접 내려받기</h2>
+  <p class="s-sub">실습 4는 준비된 파일 03·04로 진행합니다. 실제 값으로 해 보려면 KAMIS와 기상청에서 <span class="mark">같은 기간(2026-09-21~10-02)</span> 자료를 받아 03·04 대신 올립니다.</p>
+  <div class="s-body" style="gap:18px">
+    <div class="card tilt pop dl-card" style="flex:1;border-top:8px solid var(--orange)">
+      <h4>① KAMIS · 서울 소매가격 <span class="src-badge o">공식 사이트</span></h4>
+      <div class="cond">서울 / 채소류 / 토마토 / 토마토 / 상품 / 2026-09-21~10-02 / 일별</div>
+      <ol><li>[조회 조건 복사] → KAMIS 소매가격 열기</li><li>조건 선택 → <b>검색하기</b></li><li>결과 위 단위 확인 (토마토 <b>1kg</b>)</li><li><b>엑셀다운로드</b> → 파일 확인</li></ol>
+      <div class="save"><b>저장 이름</b> 실제_KAMIS_서울_토마토_상품_20260921-20261002<br><b>확인</b> 결과 위 품목·품종·등급·지역·단위</div>
+      <button class="btn orange sm" data-pop="D5" style="align-self:flex-start;margin-top:auto">KAMIS 받는 법 열기</button>
+      <label style="display:flex;gap:8px;font-size:17px"><input type="checkbox"> 받았고 파일명을 확인했다</label>
+    </div>
+    <div class="card tilt pop dl-card" style="flex:1;border-top:8px solid var(--blue)">
+      <h4>② 기상청 · 인제 일 관측자료 <span class="src-badge o">공식 사이트</span></h4>
+      <div class="cond">종관기상관측(ASOS) / 일 자료 / 인제(211) / 2026-09-21~10-02 / 평균기온·일강수량</div>
+      <ol><li>[조회 조건 복사] → 기상자료개방포털 열기</li><li>자료형태 <b>일</b> · 지점 <b>인제(211)</b> → 조회</li><li>로그인 후 <b>CSV</b> 또는 <b>Excel</b> 저장</li><li>강수 <b>공백</b>과 <b>0</b>을 구분해 확인</li></ol>
+      <div class="save"><b>저장 이름</b> 실제_ASOS_인제_20260921-20261002<br><b>확인</b> 지점명 인제 · 날짜 YYYY-MM-DD</div>
+      <button class="btn orange sm" data-pop="D6" style="align-self:flex-start;margin-top:auto">기상청 받는 법 열기</button>
+      <label style="display:flex;gap:8px;font-size:17px"><input type="checkbox"> 받았고 파일명을 확인했다</label>
+    </div>
+    <div class="col" style="flex:1;gap:14px">
+      <div class="card pop"><h4>③ AI 채팅에 함께 올릴 파일</h4>
+        <div class="attach-list">
+          <div><span class="src-badge v">실제 기반</span>01_A법인_토마토경매.xlsx</div>
+          <div><span class="src-badge o">실제</span>실제_KAMIS_서울_토마토_상품_20260921-20261002</div>
+          <div><span class="src-badge o">실제</span>실제_ASOS_인제_20260921-20261002</div>
+        </div>
+        <p class="src" style="margin-top:10px">새 AI 채팅에서 세 파일을 함께 첨부하고, 실습 4의 질문을 그대로 씁니다.</p>
+      </div>
+      <div class="card soft pop"><p style="font-size:16.5px">⚠ 경매는 <b>실제 자료 기반 교육용 데이터(수치 일부 변경)</b>, 소매·날씨는 <b>실제 값</b>입니다. 오늘은 자료를 맞춰 보는 <b>방법</b>을 연습하고, 실제 시세의 원인은 단정하지 않습니다.</p></div>
+      <div class="card soft pop" style="display:flex;flex-direction:column;gap:8px"><p style="font-size:16.5px">접속·로그인이 막히면 준비된 파일 03·04로 실습 4를 그대로 진행합니다.</p><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn ghost sm" data-pop="D4P">준비된 파일 받기</button><button class="btn ghost sm" data-pop="D7">참고 · API로 자동 받기</button></div></div>
     </div>
   </div>
 </section>
